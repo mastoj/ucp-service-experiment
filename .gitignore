@@ -1,0 +1,17 @@
+obj/
+bin/
+*.user
+*.suo
+*.cache
+*.log
+*.vspscc
+*.vssscc
+*.dbmdl
+*.bak
+*.backup
+*.tmp
+*.swp
+*.sln.docstates
+*.ncb
+
+tmp/
